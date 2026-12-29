@@ -1,0 +1,4 @@
+[submodule "tongji-university"]
+	path = tongji-university
+	url = https://github.com/nilesthump/tongji-university.git
+	branch = main
