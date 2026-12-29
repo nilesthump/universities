@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f6f7f1">
-<meta name="description" content="从图书馆双塔到嘉定湖岸，选择同济大学四平路或嘉定校区，在线浏览三维校园、定位地标、下载 GLB 模型。">
+<meta name="description" content="从图书馆双塔到嘉定湖岸，选择同济大学四平路或嘉定校区，进入教室、坐下看黑板，沿走廊下楼，第一人称漫游校园。">
 <title>同济大学 · 高校三维校园图集</title>
 <style>
 :root{--ink:#183b39;--teal:#106861;--muted:#576e68;--rule:#cedbd3;--paper:#f6f7f1}
@@ -28,6 +28,9 @@ h2{font-size:clamp(23px,2.6vw,32px);margin-top:4px}
 p{margin:0;color:var(--muted)}
 nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .card{display:block;border-radius:16px;border:1px solid var(--rule);background:#fffefa;overflow:hidden;box-shadow:0 4px 16px #183b3906}
+.pair{position:relative}
+.bird{position:absolute;top:14px;right:14px;border-radius:20px;background:#fffc;color:#103f39;font-weight:600;font-size:13px;padding:7px 15px;border:1px solid #fff8;backdrop-filter:blur(10px)}
+.bird:is(:hover,:focus-visible){background:#fff}
 .photo{overflow:hidden;aspect-ratio:1.72;background:#dee8e2}
 img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
 .caption{padding:23px 25px 25px;gap:10px}
@@ -55,27 +58,33 @@ footer a{color:var(--teal)}
   <div class="intro">
     <small lang="en">TONGJI UNIVERSITY</small>
     <h1>同济大学</h1>
-    <p>选择校区，旋转查看三维模型，或直接定位到校园地标。</p>
+    <p>从教室后排出发，走过楼道、下楼看校园。点小地图可前往其他地点。</p>
   </div>
   <nav aria-label="选择校区">
-    <a class="card" href="https://nilesthump.github.io/tongji-university/#siping">
+    <div class="pair">
+    <a class="card" href="https://nilesthump.github.io/tongji-university/walk.html#siping">
       <div class="photo"><img src="../tongji-university/previews/siping-detail.jpg" onerror="this.onerror=null;this.src='./tongji-university/previews/siping-detail.jpg'" alt="四平路校区图书馆双塔和两侧教学楼的三维模型" width="1580" height="1088"></div>
       <div class="caption">
         <div><small lang="en">SIPING ROAD CAMPUS</small><h2>四平路校区</h2></div>
-        <span class="go">进入校园 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></span>
+        <span class="go">步行漫游 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></span>
       </div>
     </a>
-    <a class="card" href="https://nilesthump.github.io/tongji-university/#jiading">
+    <a class="bird" aria-label="鸟瞰四平路校区" href="https://nilesthump.github.io/tongji-university/#siping">鸟瞰 ↗</a>
+    </div>
+    <div class="pair">
+    <a class="card" href="https://nilesthump.github.io/tongji-university/walk.html#jiading">
       <div class="photo"><img src="../tongji-university/previews/jiading-detail.jpg" onerror="this.onerror=null;this.src='./tongji-university/previews/jiading-detail.jpg'" alt="嘉定校区图书馆、湖岸和教学楼连廊的三维模型" width="1580" height="1088"></div>
       <div class="caption">
         <div><small lang="en">JIADING CAMPUS</small><h2>嘉定校区</h2></div>
-        <span class="go">进入校园 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></span>
+        <span class="go">步行漫游 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></span>
       </div>
     </a>
+    <a class="bird" aria-label="鸟瞰嘉定校区" href="https://nilesthump.github.io/tongji-university/#jiading">鸟瞰 ↗</a>
+    </div>
   </nav>
 </main>
 <footer>
-  <span>非官方校园模型，部分建筑高度和立面细节为估算。</span>
+  <span>非官方模型。教学楼室内按真实尺度估算，其余建筑展示外观。</span>
   <a href="https://github.com/nilesthump/tongji-university">模型下载与航拍资料 ↗</a>
 </footer>
 </div>
