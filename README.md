@@ -1,5 +1,7 @@
 # Universities · 高校三维校园模型
 
+[在线浏览高校目录](https://nilesthump.github.io/universities/)　·　[四平路校区](https://nilesthump.github.io/tongji-university/#siping)　·　[嘉定校区](https://nilesthump.github.io/tongji-university/#jiading)
+
 每所学校独立建仓，校区在学校仓库内分别维护。总仓通过 Git submodule 固定已经收录的学校版本。
 
 ## 目录
@@ -25,7 +27,7 @@ git submodule status
 
 ## 浏览同济大学
 
-在总仓根目录运行以下命令，然后打开 [四平路](http://127.0.0.1:8000/viewer.html#siping) 或 [嘉定](http://127.0.0.1:8000/viewer.html#jiading)。
+在总仓根目录运行以下命令，然后打开 [四平路](http://127.0.0.1:8000/index.html#siping) 或 [嘉定](http://127.0.0.1:8000/index.html#jiading)。
 
 ```sh
 python -m http.server 8000 --bind 127.0.0.1 --directory tongji-university

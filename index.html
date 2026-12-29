@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f7f1">
+<meta name="description" content="从图书馆双塔到嘉定湖岸，选择同济大学四平路或嘉定校区，在线浏览三维校园、定位地标、下载 GLB 模型。">
+<title>同济大学 · 高校三维校园图集</title>
+<style>
+:root{--ink:#183b39;--teal:#106861;--muted:#576e68;--rule:#cedbd3;--paper:#f6f7f1}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid var(--teal);outline-offset:5px}
+.wrap{max-width:1192px;padding:0 clamp(18px,5vw,54px);margin:auto}
+header,footer,.brand,.caption,.go,.source{display:flex;align-items:center}
+header,footer,.caption{justify-content:space-between}
+header{height:78px;border-bottom:1px solid var(--rule)}
+.brand{gap:11px;font-size:17px;letter-spacing:.08em}
+.brand svg{width:33px;height:33px}
+.source{gap:8px;font:500 14px system-ui,sans-serif}
+.source:hover,footer a:hover{color:var(--teal);text-decoration:underline;text-underline-offset:4px}
+.intro{margin:clamp(32px,6vh,68px) 0 28px}
+small{display:block;color:var(--teal);font:600 11px/1.5 system-ui,sans-serif;letter-spacing:.16em}
+h1,h2{font-family:"Songti SC",STSong,"Noto Serif CJK SC",serif;margin:0;letter-spacing:.06em;line-height:1.32}
+h1{font-size:clamp(38px,5.2vw,59px);margin:5px 0 8px}
+h2{font-size:clamp(23px,2.6vw,32px);margin-top:4px}
+p{margin:0;color:var(--muted)}
+nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.card{display:block;border-radius:16px;border:1px solid var(--rule);background:#fffefa;overflow:hidden;box-shadow:0 4px 16px #183b3906}
+.photo{overflow:hidden;aspect-ratio:1.72;background:#dee8e2}
+img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.caption{padding:23px 25px 25px;gap:10px}
+.go{gap:9px;border-radius:30px;background:#e2eee8;color:var(--teal);padding:10px 15px;font-size:14px;font-weight:600;white-space:nowrap}
+.go svg,.source svg{width:18px;height:18px;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.card:hover .go,.card:focus-visible .go{color:#fff;background:var(--teal)}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.card:hover img{transform:scale(1.045)}}
+footer{gap:16px;flex-wrap:wrap;margin:36px 0 26px;padding-top:20px;border-top:1px solid var(--rule);font-size:13px;color:var(--muted)}
+footer a{color:var(--teal)}
+@media(max-width:880px){.caption{padding:17px}.go{font-size:13px;padding:8px 12px;gap:5px}nav{gap:16px}small{font-size:10px}}
+@media(max-width:730px){header{height:62px}.brand{font-size:15px;gap:8px}.brand svg{width:28px}.intro{margin:25px 0 20px}nav{grid-template-columns:1fr}.photo{aspect-ratio:2}.intro p{font-size:14px}footer{margin-top:23px;gap:8px}}
+@media(max-width:360px){.caption{padding:14px}.go{padding:7px 9px}.caption small{letter-spacing:.08em}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><path fill="#14675f" d="M20 1 39 11 20 21 1 11Z"/><path fill="#649a91" d="M1 14 18.5 23.1V39l-7-3.7v-9L1 20.7Z"/><path fill="#154542" d="M39 14 21.5 23.1V39l7-3.7v-9L39 20.7Z"/><path stroke="#fff" stroke-width="1.5" d="M12 10l9 4.8m-5-2.7 10-5.2"/></svg>
+    <strong>高校三维校园图集</strong>
+  </div>
+  <a class="source" href="https://github.com/nilesthump/universities">GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</header>
+<main>
+  <div class="intro">
+    <small lang="en">TONGJI UNIVERSITY</small>
+    <h1>同济大学</h1>
+    <p>选择校区，旋转查看三维模型，或直接定位到校园地标。</p>
+  </div>
+  <nav aria-label="选择校区">
+    <a class="card" href="https://nilesthump.github.io/tongji-university/#siping">
+      <div class="photo"><img src="../tongji-university/previews/siping-detail.jpg" onerror="this.onerror=null;this.src='./tongji-university/previews/siping-detail.jpg'" alt="四平路校区图书馆双塔和两侧教学楼的三维模型" width="1580" height="1088"></div>
+      <div class="caption">
+        <div><small lang="en">SIPING ROAD CAMPUS</small><h2>四平路校区</h2></div>
+        <span class="go">进入校园 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></span>
+      </div>
+    </a>
+    <a class="card" href="https://nilesthump.github.io/tongji-university/#jiading">
+      <div class="photo"><img src="../tongji-university/previews/jiading-detail.jpg" onerror="this.onerror=null;this.src='./tongji-university/previews/jiading-detail.jpg'" alt="嘉定校区图书馆、湖岸和教学楼连廊的三维模型" width="1580" height="1088"></div>
+      <div class="caption">
+        <div><small lang="en">JIADING CAMPUS</small><h2>嘉定校区</h2></div>
+        <span class="go">进入校园 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></span>
+      </div>
+    </a>
+  </nav>
+</main>
+<footer>
+  <span>非官方校园模型，部分建筑高度和立面细节为估算。</span>
+  <a href="https://github.com/nilesthump/tongji-university">模型下载与航拍资料 ↗</a>
+</footer>
+</div>
+</body>
+</html>
